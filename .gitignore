@@ -1,0 +1,27 @@
+# Secrets — NEVER commit. Live PennKey/Duo/ColdFusion session cookies.
+auth.json
+auth.*.json
+auth-state.json
+*.backup-*.json
+.env
+.env.*
+
+# Dependencies
+node_modules/
+
+# Playwright output (regenerated each run)
+test-results/
+playwright-report/
+blob-report/
+playwright/.cache/
+
+# Runtime state shared between scenarios (recreated by scenario 1)
+.test-state.json
+
+# Editor / OS junk
+.DS_Store
+.vscode/
+.idea/
+
+# Local Claude Code settings (machine-specific permission allowlist)
+.claude/settings.local.json

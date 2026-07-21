@@ -1,0 +1,18 @@
+{
+  "name": "playwright-datahub-demo",
+  "version": "1.0.0",
+  "description": "Playwright workflow test suite for the CHAS DataHub demo (9 scenarios)",
+  "main": "index.js",
+  "scripts": {
+    "auth": "playwright test tests/setup.spec.js --project=setup",
+    "test": "playwright test tests/workflow/0 --project=chromium --workers=1",
+    "workflow": "playwright test tests/workflow/0 --project=chromium --workers=1",
+    "workflow:role": "playwright test tests/workflow/role-session --project=chromium"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@playwright/test": "^1.60.0"
+  }
+}
